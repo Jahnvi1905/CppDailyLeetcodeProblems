@@ -17,4 +17,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Jahnvi1905/CppDailyLeetcodeProblems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Jahnvi1905/CppDailyLeetcodeProblems/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Jahnvi1905/CppDailyLeetcodeProblems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
